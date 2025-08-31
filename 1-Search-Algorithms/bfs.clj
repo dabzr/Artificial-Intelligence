@@ -17,7 +17,10 @@
                 paths (reduce (fn [m n] (assoc m n (conj (paths node) n))) paths neighbors)]
             (recur queue visited paths)))))))
 
-(def problem {:S [:A :B] :A [:B] :B [:G :A] :G []})
+(def problem {:S [:A :B],
+              :A [:B],
+              :B [:G :A],
+              :G []})
 
 (println (bfs problem)) 
 

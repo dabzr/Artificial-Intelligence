@@ -8,7 +8,10 @@
       :else
       (some #(dfs graph % new-path) neighbors))))
 
-(def problem {:S [:A :B] :A [:B] :B [:G :A] :G []})
+(def problem {:S [:A :B],
+              :A [:B],
+              :B [:G :A],
+              :G []})
 
 (println (dfs problem :S [])) 
 

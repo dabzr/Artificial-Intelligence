@@ -10,9 +10,9 @@
         (let [new-nodes (map (fn [[nd cs]] [(conj path nd) (+ cost cs)]) neighbors)]
           (recur (into rest-pq new-nodes)))))))
 
-(def problem {:S [[:A 5] [:B 2]]
-              :A [[:B 1]]
-              :B [[:G 7]]
+(def problem {:S [[:A 5] [:B 2]],
+              :A [[:B 1]],
+              :B [[:G 7]],
               :G []})
 
 (println (ucs problem)) 
